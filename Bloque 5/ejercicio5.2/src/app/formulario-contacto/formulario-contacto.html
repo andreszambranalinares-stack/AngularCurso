@@ -1,0 +1,16 @@
+<form  [formGroup]="formulario" (ngSubmit)="guardar()">
+    <input formControlName="nombre" placeholder="nombre">
+        @if(formulario.get('nombre')?.invalid && formulario.get("nombre")?.touched){
+            <p >El nombre es obligatorio y debe de terner minimo 3 caracteres</p>
+        }
+    <br> <br>
+    <input formControlName="email" placeholder="email">
+        @if(formulario.get('email')?.invalid && formulario.get('email')?.touched) {
+            <p>El email es obligatorio</p>
+        }
+    <br><br>
+    <textarea formControlName="mensaje" placeholder="mensaje"></textarea>
+    <br><br>
+
+    <button type="submit" [disabled]="formulario.invalid">Guardar</button>
+</form>

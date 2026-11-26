@@ -25,14 +25,19 @@ AngularCurso/
 │   └── tsconfig*.json
 ├── Bloque 3/
 │   └── ejercicio3.4/
-└── Bloque 4/
-    └── ejercicio4.5/
+├── Bloque 4/
+│   └── ejercicio4.5/
+└── Bloque 5/
+    ├── ejercicio5.2/
+    └── ejercicio5.6/
 ```
 
 - [Bloque 1](Bloque%201/README.md): proyecto de los ejercicios del bloque 1.
 - [Bloque 2](Bloque%202/README.md): proyecto de los ejercicios del bloque 2. El ejercicio 2.7 incluye su propio proyecto Angular.
 - [Bloque 3 · ejercicio 3.4](Bloque%203/ejercicio3.4/README.md): proyecto de panel de acciones y notificaciones.
 - [Bloque 4 · ejercicio 4.5](Bloque%204/ejercicio4.5/README.md): proyecto Agencia Orion con el servicio de viajes.
+- [Bloque 5 · ejercicio 5.2](Bloque%205/ejercicio5.2/README.md): formulario de contacto.
+- [Bloque 5 · ejercicio 5.6](Bloque%205/ejercicio5.6/README.md): formulario de alta de pedido.
 
 Los ejercicios 2.3, 2.4 y 2.6 tienen carpetas reservadas. Los ejercicios realizados conservan sus archivos y su estado de desarrollo.
 
@@ -72,6 +77,16 @@ Desde la raíz del repositorio:
 
 ```bash
 cd "Bloque 4/ejercicio4.5"
+npm ci
+npm start
+```
+
+## Ejecutar los ejercicios del bloque 5
+
+Desde la raíz del repositorio:
+
+```bash
+cd "Bloque 5/ejercicio5.2"   # o "Bloque 5/ejercicio5.6"
 npm ci
 npm start
 ```
